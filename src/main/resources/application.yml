@@ -1,0 +1,19 @@
+deepseek:
+  api-key: sk-1beb8ff47dfc4371a3614dc518e04b21
+  base-url: https://dashscope.aliyuncs.com/compatible-mode
+
+server:
+  port: 8080
+  spring:
+    data:
+      redis:
+        host: localhost
+        port: 6379
+        password:          # 如果设置了密码就填，没有则留空
+        timeout: 3000ms
+        lettuce: # 使用 Lettuce 连接池
+          pool:
+            max-active: 8
+            max-idle: 8
+            min-idle: 2
+            max-wait: 1000ms
