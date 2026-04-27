@@ -1,5 +1,5 @@
 deepseek:
-  api-key: sk-1beb8ff47dfc4371a3614dc518e04b21
+  api-key: ${DEEPSEEK_API_KEY:}
   base-url: https://dashscope.aliyuncs.com/compatible-mode
 
 server:
